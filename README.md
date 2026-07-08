@@ -32,19 +32,19 @@ Users can search for any city around the world and instantly view its current we
 
 ### Cairo
 
-![Cairo](Screenshot%202026-07-08%20063555.png)
+![Cairo](imgs\cairo.png)
 
 ---
 
 ### Miami
 
-![Miami](Screenshot%202026-07-08%20063609.png)
+![Miami](imgs\miami.png)
 
 ---
 
 ### Alexandria
 
-![Alexandria](Screenshot%202026-07-08%20063624.png)
+![Alexandria](imgs\alex.png)
 
 ---
 
